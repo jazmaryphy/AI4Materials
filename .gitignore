@@ -1,0 +1,26 @@
+# Large or non-code folders (back these up separately)
+literature/
+data/
+models/
+
+TODO/
+
+# Data inside individual projects
+projects/*/data/
+
+# Documents and model files
+*.pdf
+*.pth
+*.pt
+*.ckpt
+*.model
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+
+# System files
+.DS_Store
